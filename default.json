@@ -6,8 +6,8 @@
     {
       "matchUpdateTypes": ["minor", "patch", "digest", "pin"],
       "groupName": "non-major updates",
-      "groupSlug": "non-major"
-      "automerge": true
+      "groupSlug": "non-major",
+      "automerge": true,
     }
   ]
 }
