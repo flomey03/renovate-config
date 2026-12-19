@@ -6,6 +6,7 @@
   "dependencyDashboard": {
     "enabled": true,
   },
+  "dependencyDashboardApproval": false,
   "packageRules": [
     {
       "matchUpdateTypes": [
